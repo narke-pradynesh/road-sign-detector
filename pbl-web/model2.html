@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowchart</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .flowchart {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        .row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .box {
+            background: #4a90e2;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+        .box:hover {
+            background: #357ab7;
+            transform: scale(1.05);
+        }
+        .arrow {
+            font-size: 18px;
+            color: #4a90e2;
+        }
+    </style>
+</head>
+<body>
+    <div class="flowchart">
+        <div class="row">
+            <a href="start.html" class="box">Start</a>
+            <span class="arrow">→</span>
+            <a href="webcam-input.html" class="box">Web Cam Input</a>
+            <span class="arrow">→</span>
+            <a href="data-preprocessing.html" class="box">Data Preprocessing</a>
+        </div>
+        <div class="row">
+            <a href="reshaping.html" class="box">Reshaping</a>
+            <span class="arrow">→</span>
+            <a href="normalization.html" class="box">Normalization</a>
+            <span class="arrow">→</span>
+            <a href="model-training.html" class="box">Model Training</a>
+        </div>
+        <div class="row">
+            <a href="convolution.html" class="box">Convolution</a>
+            <span class="arrow">→</span>
+            <a href="maxpooling.html" class="box">Max Pooling</a>
+            <span class="arrow">→</span>
+            <a href="flattening.html" class="box">Flattening</a>
+            <span class="arrow">→</span>
+            <a href="fully-connected.html" class="box">Fully Connected Layer</a>
+        </div>
+        <div class="row">
+            <a href="evaluation.html" class="box">Model Evaluation</a>
+            <span class="arrow">→</span>
+            <a href="accuracy.html" class="box">Accuracy</a>
+            <span class="arrow">→</span>
+            <a href="precision.html" class="box">Precision</a>
+        </div>
+        <div class="row">
+            <a href="real-time-prediction.html" class="box">Real-Time Prediction</a>
+            <span class="arrow">→</span>
+            <a href="predict-class.html" class="box">Predict Class of Input</a>
+            <span class="arrow">→</span>
+            <a href="display-confidence.html" class="box">Display Confidence Score</a>
+        </div>
+        <div class="row">
+            <a href="ui-module.html" class="box">UI Module</a>
+            <span class="arrow">→</span>
+            <a href="upload-input.html" class="box">Upload Input</a>
+        </div>
+        <div class="row">
+            <a href="display-prediction.html" class="box">Display Predicted Class</a>
+            <span class="arrow">→</span>
+            <a href="deployment.html" class="box">Deployment Module</a>
+            <span class="arrow">→</span>
+            <a href="real-world.html" class="box">Real-World Use</a>
+            <span class="arrow">→</span>
+            <a href="cloud-api.html" class="box">Cloud-based API</a>
+            <span class="arrow">→</span>
+            <a href="end.html" class="box">End</a>
+        </div>
+    </div>
+</body>
+</html>
